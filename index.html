@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+      <form >
+        <input type="text" placeholder="enter location here" id="inp" value=""  >
+            <button type="submit">Search</button>
+       </form>
+    <div class="container">
+     <div class="loader"></div>
+     <h2 class="city"></h2>
+     <img class="img" src="" alt="">
+      <h2 class="description"></h2>
+       
+       <h2 class="temp"></h2>
+       <div class="extra-info">
+        <div id="humi">
+            <p>Humidity</p>
+            <h1 class="humi"></h1>
+        </div>
+          <div id="wind">
+            <p>Wind</p>
+            <h1 class="wind"></h1>
+        </div>
+       
+       </div>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>
