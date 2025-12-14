@@ -40,7 +40,7 @@ input {
 
 
 .extra-info p{
-    color: grey;
+    color: black;
 }
 ::placeholder {
   color: #333;
@@ -49,7 +49,7 @@ input {
     display: flex;
     justify-content: space-evenly;
         margin-top: 33px;
- background: linear-gradient(135deg, #33267a, #6a5acd);;
+ background:#708bac;
     padding: 22px;
     border-radius: 18px;
 }
@@ -59,7 +59,7 @@ button {
   border: none;
   font-size: 16px;
   cursor: pointer;
-  background: #4facfe;
+  background: #10b856;
   color: #fff;
   transition: 0.3s;
 }
@@ -156,7 +156,7 @@ button:hover {
   100% { transform: translateY(0); }
 }
 body.day {
-  background: linear-gradient(135deg, #4facfe, #00c6fb);
+  background: linear-gradient(135deg, #4facfe, #02113e);
 }
 
 body.night {
